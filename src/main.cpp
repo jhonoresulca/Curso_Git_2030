@@ -2,10 +2,7 @@
 
 // put function declarations here:
 int myFunction(int, int);
-//
-//hola
-//hola a todos
-//
+
 void setup() {
   // put your setup code here, to run once:
   int result = myFunction(2, 3);
@@ -18,5 +15,9 @@ void loop() {
 
 // put function definitions here:
 int myFunction(int x, int y) {
+  return x + y;
+}
+//sesnor d temperatura
+int ds18b20(int x, int y) {
   return x + y;
 }
