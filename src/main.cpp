@@ -21,3 +21,7 @@ int myFunction(int x, int y) {
 int ds18b20(int x, int y) {
   return x + y;
 }
+//control wifi
+int wifi_5g(int x, int y) {
+  return x + y;
+}
